@@ -1,0 +1,29 @@
+﻿using AutoMapper;
+using Entities.Models;
+using Shared.DataTransferObjects.Company;
+using Shared.DataTransferObjects.Employee;
+
+namespace CompanyEmployees
+{
+    public class MappingProfile : Profile
+    {
+        public MappingProfile()
+        {
+            CreateMap<Company, CompanyDto>()
+                .ForMember(
+                    c => c.FullAddress,
+                    opt => opt.MapFrom(x => string.Join(' ', new object?[] { x.Address, x.Country }))
+                );
+
+            CreateMap<CompanyForCreationDto, Company>();
+
+            CreateMap<CompanyForUpdateDto, Company>();
+
+            CreateMap<Employee, EmployeeDto>();
+
+            CreateMap<EmployeeForCreationDto, Employee>();
+
+            CreateMap<EmployeeForUpdateDto, Employee>().ReverseMap();
+        }
+    }
+}

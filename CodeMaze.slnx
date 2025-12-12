@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="CompanyEmployees.Presentation/CompanyEmployees.Presentation.csproj" Id="677b762c-e435-484f-9453-b4cd37918219" />
+  <Project Path="CompanyEmployees/CompanyEmployees.csproj" />
+  <Project Path="Contracts/Contracts.csproj" Id="0aa3691d-c4aa-4314-afb8-cbd6ff1ea6e0" />
+  <Project Path="Entities/Entities.csproj" Id="38ea6e9a-cdfc-4584-81cd-7978022b7cd0" />
+  <Project Path="LoggerService/LoggerService.csproj" Id="85a20039-9e0f-419f-8533-185bda50b3eb" />
+  <Project Path="MiddlewareExample/MiddlewareExample.csproj" Id="3f9e5d3e-ef7e-4d91-80ef-af4d5496c98f" />
+  <Project Path="Repository/Repository.csproj" Id="bd0c3c78-d7ff-419b-a395-2d2b271f91b3" />
+  <Project Path="Service.Contracts/Service.Contracts.csproj" Id="b09a3819-309c-492f-8bc7-97e9c8111b05" />
+  <Project Path="Service/Service.csproj" Id="c3f1e240-935f-496a-b066-caa0be18fbbc" />
+  <Project Path="Shared/Shared.csproj" Id="a019ba5c-73fd-4f5f-9066-ee2cc0b5ea6b" />
+</Solution>
